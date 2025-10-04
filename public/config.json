@@ -1,0 +1,117 @@
+{
+  "cardsPerRow": 3,
+  "pageTitle": "常用站点导航",
+  "footerText": "© 2025 导航站 by KleinerSource",
+  "cards": [
+    {
+      "id": 1,
+      "title": "航发采集器",
+      "description": "用于采集航发相关数据, 提供高效的数据查询和采集功能.",
+      "url": "https://hf.ksccc.cc:4433/",
+      "icon": "fas fa-rocket",
+      "iconColor": "icon-rocket",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": 2,
+      "title": "新航发采集器",
+      "description": "用于新采集航发相关数据, 提供高效的数据查询和采集功能.",
+      "url": "https://hf2.ksccc.cc:4433/",
+      "icon": "fas fa-rocket",
+      "iconColor": "icon-rocket",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": 3,
+      "title": "属性编辑器",
+      "description": "在线编辑齐心属性值模板档, 支持自动识别销售单位型号数据类型, 批量填写和校验规则.",
+      "url": "https://hfsx.ksccc.cc:4433/",
+      "icon": "fas fa-edit",
+      "iconColor": "icon-edit",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 3
+    },
+    {
+      "id": 4,
+      "title": "航发全网报价",
+      "description": "在线下载全网报价单, 上传并且提交报价单.",
+      "url": "https://qwbj.ksccc.cc:4433/",
+      "icon": "fas fa-edit",
+      "iconColor": "icon-edit",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 4
+    },
+    {
+      "id": 5,
+      "title": "文描生成器",
+      "description": "自动生成产品或服务的描述文本, 提升内容创作效率.",
+      "url": "https://hfwm.ksccc.cc:4433/",
+      "icon": "fas fa-file-alt",
+      "iconColor": "icon-file-alt",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 5
+    },
+    {
+      "id": 6,
+      "title": "国网链接生成器",
+      "description": "用于生成国网商城下单链接, 提供给客户下单.",
+      "url": "https://esgcc.ksccc.cc:4433/",
+      "icon": "fas fa-link",
+      "iconColor": "icon-link",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 6
+    },
+    {
+      "id": 7,
+      "title": "KMS激活",
+      "description": "提供 KMS 激活相关服务或信息.",
+      "url": "https://kms.ksccc.cc:4433/",
+      "icon": "fas fa-key",
+      "iconColor": "icon-key",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 7
+    },
+    {
+      "id": 8,
+      "title": "我的博客",
+      "description": "分享技术、生活或其他内容的个人博客.",
+      "url": "https://blog.ksccc.cc:4433/",
+      "icon": "fas fa-blog",
+      "iconColor": "icon-blog",
+      "openInIframe": false,
+      "enabled": true,
+      "order": 8
+    },
+    {
+      "id": 9,
+      "title": "命运2 机器人",
+      "description": "与命运（Destiny2）游戏相关的机器人或工具.",
+      "url": "https://d2.ksccc.cc:4433/",
+      "icon": "fas fa-robot",
+      "iconColor": "icon-robot",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 9
+    },
+    {
+      "id": 10,
+      "title": "订阅转换器",
+      "description": "转换订阅 Url.",
+      "url": "/subconverter",
+      "icon": "fas fa-exchange-alt",
+      "iconColor": "icon-edit",
+      "openInIframe": true,
+      "enabled": true,
+      "order": 10
+    }
+  ]
+}
